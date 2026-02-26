@@ -1,0 +1,11 @@
+# Entornos virtuales
+.venv/
+venv/
+__pycache__/
+
+# Variables de entorno (¡CRÍTICO!)
+.env
+
+# Archivos del sistema operativo
+.DS_Store
+

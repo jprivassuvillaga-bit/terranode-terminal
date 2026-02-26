@@ -1,0 +1,6 @@
+fredapi
+streamlit
+pandas
+plotly
+supabase
+python-dotenv
